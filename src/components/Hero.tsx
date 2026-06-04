@@ -6,13 +6,13 @@ const Hero: React.FC = () => {
   
   useEffect(() => {
     const texts = [
-  "Build full-stack apps with MERN.",
-  "Design scalable, reliable systems.",
-  "Create responsive UIs with modern tools.",
-  "Implement secure auth systems.",
-  "Work with REST APIs and data flows.",
-  "Write clean, optimized code.",
-  "Collaborate in agile teams."
+  "Build responsive web applications with React.",
+  "Automate testing using Selenium and Cucumber.",
+  "Work with APIs, databases, and cloud services.",
+  "Create clean, user-friendly interfaces.",
+  "Improve software quality through automation.",
+  "Develop scalable and reliable solutions.",
+  "Solve real-world problems through software engineering."
 ];
 
     
@@ -77,6 +77,9 @@ const Hero: React.FC = () => {
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-4 text-gray-900 dark:text-white">
           Hi, I'm <span className="text-blue-600 dark:text-blue-400">Rohan Samuel</span>
         </h1>
+        <h3 className="text-lg md:text-xl mb-6 text-blue-600 dark:text-blue-400 font-medium">
+  Associate Software Engineer Intern @ Mphasis
+</h3>
         
         <h2 className="text-xl md:text-2xl lg:text-3xl mb-6 text-gray-700 dark:text-gray-300 font-mono">
           I <span className="text-purple-600 dark:text-purple-400">{"{"}</span> 
@@ -84,11 +87,12 @@ const Hero: React.FC = () => {
           <span className="inline-block w-2 h-5 bg-purple-600 dark:bg-purple-400 animate-blink"></span>
           <span className="text-purple-600 dark:text-purple-400">{"}"}</span>
         </h2>
-        
+    
         <p className="text-lg md:text-xl max-w-2xl mb-8 text-gray-600 dark:text-gray-400">
-          Software engineer with experience in the MERN stack and modern web technologies.
-          I enjoy building reliable, scalable systems and writing clean, maintainable code.
-        </p>
+  Associate Software Engineer Intern at Mphasis and final-year Computer Science
+  student. Passionate about frontend development, test automation, and building
+  reliable software solutions using modern technologies.
+</p>
         
         <div className="flex flex-wrap justify-center gap-4 mb-12">
           <a 
