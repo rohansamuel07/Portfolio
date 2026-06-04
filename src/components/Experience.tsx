@@ -12,6 +12,23 @@ interface ExperienceItem {
 
 const Experience: React.FC = () => {
   const experiences: ExperienceItem[] = [
+
+    {
+    id: 'mphasis',
+    company: 'Mphasis',
+    role: 'Associate Software Engineer Intern',
+    period: 'Jan 2026 - Present',
+    description:
+      'Working on software testing, test automation, and quality assurance using industry-standard tools and frameworks.',
+    achievements: [
+      'Learned software testing fundamentals including functional testing, test case design, and defect identification',
+      'Automated web application testing using Selenium WebDriver and implemented Behavior-Driven Development (BDD) using Cucumber',
+      'Worked with API testing tools such as Postman to validate backend services and ensure application reliability',
+      'Used testing frameworks including Page Object Model (POM) and TestNG to build structured and maintainable automation suites',
+      'Gained practical experience in automation framework development, improving software quality, test coverage, and reliability',
+    ],
+  },
+
     {
       id: 'matchkin',
       company: 'Matchkin (Remote)',

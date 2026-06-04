@@ -32,6 +32,15 @@ const Skills: React.FC = () => {
       ]
     },
     {
+  title: 'Testing & Automation',
+  skills: [
+    { name: 'Selenium', icon: '🧪', color: 'bg-green-600' },
+    { name: 'Cucumber', icon: '🥒', color: 'bg-green-500' },
+    { name: 'Postman', icon: '📮', color: 'bg-orange-500' },
+    { name: 'TestNG', icon: '✅', color: 'bg-red-600' },
+  ]
+},
+    {
       title: 'Databases & Hosting',
       skills: [
         { name: 'MySQL', icon: '🐬', color: 'bg-blue-600' },
@@ -43,8 +52,23 @@ const Skills: React.FC = () => {
   ];
 
   const allTechnologies = [
-    'C', 'Java', 'HTML', 'CSS', 'React.js', 'MySQL', 'MongoDB', 'Firebase', 'Render', 'VS Code', 'Insomnia', 'GitHub'
-  ];
+  'C',
+  'Java',
+  'HTML',
+  'CSS',
+  'React.js',
+  'Selenium',
+  'Cucumber',
+  'Postman',
+  'TestNG',
+  'MySQL',
+  'MongoDB',
+  'Firebase',
+  'Render',
+  'VS Code',
+  'Insomnia',
+  'GitHub'
+];
 
   return (
     <section id="skills" className="py-20 bg-gray-50 dark:bg-gray-800">
@@ -67,7 +91,7 @@ const Skills: React.FC = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {skillCategories.map((category, idx) => (
             <div
               key={idx}
